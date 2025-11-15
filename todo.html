@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Interactive To-Do List</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+
+    <div class="todo-container">
+        <h1>⭐ My Pro Tasks</h1>
+        
+
+        <div class="stats-and-filter">
+            <span class="task-counter">
+                Total Tasks: <strong id="totalCount">0</strong> | Pending: <strong id="pendingCount">0</strong>
+            </span>
+            <select id="filterTasks">
+                <option value="all">Show All Tasks</option>
+                <option value="pending">Show Pending Only</option>
+                <option value="completed">Show Completed Only</option>
+                <option value="high">High Priority</option>
+                <option value="medium">Medium Priority</option>
+                <option value="low">Low Priority</option>
+            </select>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="taskInput" placeholder="Enter a new task..." maxlength="100">
+            <select id="prioritySelect">
+                <option value="low">Low Priority</option>
+                <option value="medium" selected>Medium Priority</option>
+                <option value="high">High Priority</option>
+            </select>
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+
+        <ul id="todoList">
+            </ul>
+        
+        <p id="emptyMessage" style="display: none;">You're caught up! No tasks match the current filter. ✅</p>
+    </div>
+    <script src="todo.js"></script>
+</body>
+</html>
